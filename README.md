@@ -259,28 +259,15 @@ Example:
 
 | 💻 Technology              | 📝 Description                      |
 | -------------------------- | ----------------------------------- |
-| 🔷 **C#**                  | Programming Language                |
-| 🟣 **.NET**                | Application Framework               |
 | ⌨️ **Console Application** | User Interface                      |
 | 🟦 **Visual Studio**       | Development Environment             |
-| 🖥️ **Visual Studio Code** | Alternative Development Environment |
 
 ---
 
 ## 📋 System Requirements
 
-* 🟣 **.NET SDK** installed
-* 🟦 **Visual Studio** or **Visual Studio Code**
 * 🪟 Windows, 🐧 Linux, or 🍎 macOS
 * 🌐 **Git** for cloning the repository
-
-Check your .NET installation:
-
-```bash
-dotnet --version
-```
-
----
 
 ## 🔮 Future Improvements
 
@@ -296,13 +283,6 @@ dotnet --version
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
-See the `LICENSE` file for more information.
-
----
 
 ## 👨‍💻 Project
 
