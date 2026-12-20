@@ -308,10 +308,3 @@ See the `LICENSE` file for more information.
 
 ### 🚗 Expressway Toll System CLI 🛣️
 
-A **C#-based expressway toll management system** developed for educational and demonstration purposes.
-
----
-
-### ⭐ If you like this project, don't forget to give it a Star! ⭐
-
-**Made with ❤️ using C# and .NET**
